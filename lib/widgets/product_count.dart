@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ProductCount extends StatelessWidget {
-  const ProductCount({
-    super.key,
-  });
+  const ProductCount({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +10,6 @@ class ProductCount extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.only(right: 12),
           child: IconButton(
-            padding: EdgeInsets.zero,
             onPressed: () {},
             icon: Icon(Icons.remove, color: Color(0xff7C7D7C)),
           ),

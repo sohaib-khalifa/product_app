@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ProductFav extends StatelessWidget {
-  const ProductFav({
-    super.key,
-  });
+  const ProductFav({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -14,10 +12,7 @@ class ProductFav extends StatelessWidget {
           children: [
             Text(
               'Narurel Red Apple',
-              style: TextStyle(
-                fontWeight: FontWeight.w600,
-                fontSize: 22,
-              ),
+              style: TextStyle(fontWeight: FontWeight.w600, fontSize: 22),
             ),
             Text(
               '1kg,price',
@@ -26,7 +21,13 @@ class ProductFav extends StatelessWidget {
           ],
         ),
         Spacer(),
-        IconButton(onPressed: () {}, icon: Icon(Icons.favorite_border)),
+        Padding(
+          padding: const EdgeInsets.only(bottom: 16),
+          child: IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.favorite_border),
+          ),
+        ),
       ],
     );
   }
